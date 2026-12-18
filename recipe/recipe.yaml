@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ZODB
-  version: "6.5"
+  version: "6.5.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | lower }}-${{ version }}.tar.gz
-  sha256: 38866d1166ba00e78cbb041f6887c962c2f1f07bbfed4b9ca6f341608db0495f
+  sha256: 8831bb01408d935b8429fb66728e57031efde5b919b1e7defa6a9e62c3ac60db
 
 build:
   number: 0
